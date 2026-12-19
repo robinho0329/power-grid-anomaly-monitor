@@ -1,9 +1,9 @@
-# 📅 데일리 리포트 — 2026-12-18 (KST)
+# 📅 데일리 리포트 — 2026-12-19 (KST)
 
-> 자동 생성: 2026-12-18 14:20 KST · GitHub Actions `daily_loop.yml`
+> 자동 생성: 2026-12-19 14:09 KST · GitHub Actions `daily_loop.yml`
 
 ## ✅ 회귀 테스트
-- 🟢 `27 passed, 27 warnings in 2.86s`
+- 🟢 `27 passed, 27 warnings in 2.84s`
 
 ## 📦 누적 데이터
 - 총 누적: **15,670 건** (3038.7시간 분량)
